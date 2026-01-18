@@ -10,7 +10,7 @@
 
 #define MONITOR_PIN 12
 #define TACH_PIN    16
-#define FAN_CTRL_PIN 25  // Change this to your fan control pin
+#define FAN_CTRL_PIN 25  
 
 // Pi 5 RP1 GPIO base address
 #define RP1_GPIO_BASE       0x1f000d0000ULL
