@@ -1,0 +1,23 @@
+{
+    "version": 4,
+    "configurations": [
+        {
+            "name": "qnx",
+            "includePath": [
+                "${workspaceFolder}/**",
+                "C:/Users/shawn_4naoqa7/qnx800/target/qnx/usr/include/devs"
+            ],
+            "compilerPath": "${env:QNX_HOST}/usr/bin/ntoaarch64le-gcc",
+            "defines": [
+                "${default}"
+            ],
+            "forcedInclude": [
+                ".vscode/preinclude.h"
+            ],
+            "cStandard": "${default}",
+            "cppStandard": "${default}",
+            "intelliSenseMode": "${default}",
+            "configurationProvider": "qnx.qnx-vscode"
+        }
+    ]
+}

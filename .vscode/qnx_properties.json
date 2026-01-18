@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "template": {
+    "projectId": "hello_c",
+    "artifactName": "hello",
+    "buildType": "SimpleMake",
+    "language": "c",
+    "archlist": "aarch64le",
+    "artifactType": "Executable"
+  }
+}
